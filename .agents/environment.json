@@ -1,0 +1,3 @@
+{
+  "install": "unzip -oq elaywer-invoice.zip -d \"$HOME\" && npm --prefix \"$HOME/elaywer-invoice/backend\" ci --no-audit --no-fund && (cd \"$HOME/elaywer-invoice/backend\" && npx prisma generate) && PUPPETEER_SKIP_DOWNLOAD=true npm --prefix \"$HOME/elaywer-invoice/frontend\" ci --no-audit --no-fund && npm --prefix \"$HOME/elaywer-invoice/frontend\" run build"
+}
